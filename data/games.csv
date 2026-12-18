@@ -1,19 +1,19 @@
 timestamp_utc,appid,name,primary_genre,all_genres,is_free,price_usd,current_players,num_achievements,avg_ach_pct,median_ach_pct
-2026-12-18T08:09:45.298740+00:00,730,Counter-Strike 2,Action,"Action, Free To Play",True,0.0,599009,1,41.5,41.5
-2026-12-18T08:09:45.298740+00:00,570,Dota 2,Action,"Action, Strategy, Free To Play",True,0.0,403692,0,,
-2026-12-18T08:09:45.298740+00:00,440,Team Fortress 2,Action,"Action, Free To Play",True,0.0,94463,520,11.03,9.9
-2026-12-18T08:09:45.298740+00:00,550,Left 4 Dead 2,Action,Action,False,1.99,20828,101,11.64,6.5
-2026-12-18T08:09:45.298740+00:00,620,Portal 2,Action,"Action, Adventure",False,1.99,1014,51,24.13,24.4
-2026-12-18T08:09:45.298740+00:00,105600,Terraria,Action,"Action, Adventure, Indie, RPG",False,4.99,20536,137,26.75,24.7
-2026-12-18T08:09:45.298740+00:00,252490,Rust,Action,"Action, Adventure, Indie, Massively Multiplayer, RPG",False,19.99,58282,116,16.04,3.5
-2026-12-18T08:09:45.298740+00:00,264710,Subnautica,Adventure,"Adventure, Indie",False,7.49,1873,17,32.77,32.3
-2026-12-18T08:09:45.298740+00:00,289070,Sid Meier’s Civilization® VI,Strategy,Strategy,False,5.99,21011,320,5.85,1.6
-2026-12-18T08:09:45.298740+00:00,292030,The Witcher 3: Wild Hunt — Remastered,RPG,RPG,False,19.99,11638,78,16.74,13.35
-2026-12-18T08:09:45.298740+00:00,367520,Hollow Knight,Action,"Action, Adventure, Indie",False,7.49,10281,63,26.53,24.8
-2026-12-18T08:09:45.298740+00:00,413150,Stardew Valley,Indie,"Indie, RPG, Simulation",False,8.99,44811,49,21.29,16.4
-2026-12-18T08:09:45.298740+00:00,427520,Factorio,Casual,"Casual, Indie, Simulation, Strategy",False,35.0,8332,88,20.01,15.05
-2026-12-18T08:09:45.298740+00:00,1086940,Baldur's Gate 3,Adventure,"Adventure, RPG, Strategy",False,38.99,19838,54,27.48,24.75
-2026-12-18T08:09:45.298740+00:00,1091500,Cyberpunk 2077,RPG,RPG,False,17.99,31837,57,23.34,16.4
-2026-12-18T08:09:45.298740+00:00,1145360,Hades,Action,"Action, Indie, RPG",False,6.24,2486,49,25.24,19.5
-2026-12-18T08:09:45.298740+00:00,1172470,Apex Legends™,Action,"Action, Adventure, Free To Play",True,0.0,76248,12,30.35,30.2
-2026-12-18T08:09:45.298740+00:00,1245620,ELDEN RING,Action,"Action, RPG",False,38.99,17561,42,41.57,42.4
+2026-12-18T09:17:57.953023+00:00,730,Counter-Strike 2,Action,"Action, Free To Play",True,0.0,656978,1,41.5,41.5
+2026-12-18T09:17:57.953023+00:00,570,Dota 2,Action,"Action, Strategy, Free To Play",True,0.0,438673,0,,
+2026-12-18T09:17:57.953023+00:00,440,Team Fortress 2,Action,"Action, Free To Play",True,0.0,97806,520,11.03,9.9
+2026-12-18T09:17:57.953023+00:00,550,Left 4 Dead 2,Action,Action,False,1.99,21670,101,11.64,6.5
+2026-12-18T09:17:57.953023+00:00,620,Portal 2,Action,"Action, Adventure",False,1.99,1034,51,24.13,24.4
+2026-12-18T09:17:57.953023+00:00,105600,Terraria,Action,"Action, Adventure, Indie, RPG",False,4.99,21836,137,26.75,24.7
+2026-12-18T09:17:57.953023+00:00,252490,Rust,Action,"Action, Adventure, Indie, Massively Multiplayer, RPG",False,19.99,62992,116,16.04,3.5
+2026-12-18T09:17:57.953023+00:00,264710,Subnautica,Adventure,"Adventure, Indie",False,7.49,1988,17,32.77,32.3
+2026-12-18T09:17:57.953023+00:00,289070,Sid Meier’s Civilization® VI,Strategy,Strategy,False,5.99,22050,320,5.85,1.6
+2026-12-18T09:17:57.953023+00:00,292030,The Witcher 3: Wild Hunt — Remastered,RPG,RPG,False,19.99,13127,78,16.74,13.35
+2026-12-18T09:17:57.953023+00:00,367520,Hollow Knight,Action,"Action, Adventure, Indie",False,7.49,11486,63,26.53,24.8
+2026-12-18T09:17:57.953023+00:00,413150,Stardew Valley,Indie,"Indie, RPG, Simulation",False,8.99,48621,49,21.29,16.4
+2026-12-18T09:17:57.953023+00:00,427520,Factorio,Casual,"Casual, Indie, Simulation, Strategy",False,35.0,8789,88,20.01,15.05
+2026-12-18T09:17:57.953023+00:00,1086940,Baldur's Gate 3,Adventure,"Adventure, RPG, Strategy",False,38.99,19420,54,27.48,24.75
+2026-12-18T09:17:57.953023+00:00,1091500,Cyberpunk 2077,RPG,RPG,False,17.99,33074,57,23.34,16.4
+2026-12-18T09:17:57.953023+00:00,1145360,Hades,Action,"Action, Indie, RPG",False,6.24,2645,49,25.24,19.5
+2026-12-18T09:17:57.953023+00:00,1172470,Apex Legends™,Action,"Action, Adventure, Free To Play",True,0.0,78720,12,30.34,30.2
+2026-12-18T09:17:57.953023+00:00,1245620,ELDEN RING,Action,"Action, RPG",False,38.99,18876,42,41.57,42.4

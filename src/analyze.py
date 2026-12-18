@@ -9,7 +9,6 @@ from sklearn.decomposition import PCA
 from sklearn.metrics.pairwise import cosine_similarity
 from sklearn.preprocessing import StandardScaler
 
-os.makedirs("outputs", exist_ok=True)
 sns.set_theme(style="whitegrid")
 
 
@@ -66,6 +65,7 @@ def run_pca_and_kmeans(games_df: pd.DataFrame) -> pd.DataFrame:
     ax.set_ylabel(f"PC2 ({var2:.1f}% variance explained)")
     ax.legend(title="Cluster", loc="best")
     plt.tight_layout()
+    os.makedirs("outputs", exist_ok=True)
     plt.savefig("outputs/pca_kmeans_clusters.png", dpi=150)
     plt.close()
 
