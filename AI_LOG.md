@@ -1,7 +1,13 @@
 # AI Usage Log
 
-## Session: December 18, 2026 (Setup & Starter Code)
-* **What I asked:** How to set up a Steam Web API key (including the domain requirement), configure `.gitignore` and `.env`, fix a Git account mistake, choose a license, and generate starter Python scripts (`collect_data.py` and `analyze.py`) for Steam player statistics using PCA, K-Means, and collaborative filtering.
-* **What I kept:** The split between `src/collect_data.py` and `src/analyze.py`, the `.env` / `python-dotenv` pattern, and the use of `log1p` scaling before PCA/cosine similarity.
-* **What I changed:** [Update this with any changes you made—e.g., which AppIDs you used, whether you added your own `SEED_STEAM_ID`, or edits you made to the charts/code.]
-* **Why:** To keep API keys out of GitHub, avoid re-fetching rate-limited Steam data while iterating on graphs, and prevent outlier player counts from distorting clustering and similarity results.
+## Session: December 18, 2026 (Setup, Starter Code & Repository Structure)
+* **What I asked:** How to register a Steam Web API key (including the domain field), set up `.gitignore` and `.env`, choose a license, and create starter Python scripts (`src/collect_data.py` and `src/analyze.py`) for Steam player statistics using PCA, K-Means clustering, and collaborative filtering. I also asked for starters for `SPEC.md`, `AI_LOG.md`, and `README.md` based on the capstone deliverables PDF.
+* **What I kept:** The MIT License, the `.env` / `python-dotenv` pattern to keep my API key out of GitHub, the split between data collection (`src/collect_data.py`) and analysis (`src/analyze.py`), and `log1p` scaling before PCA and cosine similarity.
+* **What I changed:** Restarted the repository fresh after accidentally committing with the wrong Git account, configured `AndriusG11.github.io` as the API domain label, and ran the scripts directly inside VS Code.
+* **Why:** To keep credentials secure, avoid hitting Steam's rate limits while iterating on graphs, and prevent outlier player counts from distorting clustering and similarity calculations.
+
+## Session: December 18, 2026 (Testing, Domain Model, Streamlit App & Video Script)
+* **What I asked:** Help troubleshooting `pytest` setup, writing `tests/test_steam_stats.py` to test core logic and my `SPEC.md` falsification line, fixing two test failures (`FileNotFoundError` and a Tkinter `TclError` on Windows), creating `src/models.py` with a `SteamGame` domain class and invariants, building a Streamlit `app.py` with three ways to explore the data, and outlining a 3–5 minute defense video script.
+* **What I kept:** The `SteamGame` dataclass with invariant checks in `__post_init__`, the three-tab Streamlit dashboard (Genre Explorer, PCA & K-Means Clusters, and Game Similarity Recommender), and the `pytest` suite including `test_falsification_catches_broken_recommender`.
+* **What I changed:** Added `matplotlib.use("Agg")` before importing `src.analyze` in `tests/test_steam_stats.py` to avoid the Windows Tkinter backend error, moved `os.makedirs("outputs", exist_ok=True)` inside `run_pca_and_kmeans()` so `tmp_path` tests work cleanly, and ran commands via `python -m pytest` and `python -m streamlit run app.py`.
+* **Why:** To make sure all 6 tests pass reliably on any machine, meet the Strong rubric criteria for testing and a Streamlit interface, and verify every claim in `SPEC.md`.
